@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.11](https://github.com/City-of-Helsinki/haravajarjestelma/compare/haravajarjestelma-v1.8.10...haravajarjestelma-v1.8.11) (2026-12-15)
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 ([24314c0](https://github.com/City-of-Helsinki/haravajarjestelma/commit/24314c054e21044e4587690cecdcd035268b47bd))
+
 ## [1.8.10](https://github.com/City-of-Helsinki/haravajarjestelma/compare/haravajarjestelma-v1.8.9...haravajarjestelma-v1.8.10) (2026-11-06)
 
 

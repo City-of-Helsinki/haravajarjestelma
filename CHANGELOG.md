@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.12](https://github.com/City-of-Helsinki/haravajarjestelma/compare/haravajarjestelma-v1.8.11...haravajarjestelma-v1.8.12) (2027-01-02)
+
+
+### Dependencies
+
+* Bump sqlparse from 0.6.0 to 0.6.1 ([3ee9dda](https://github.com/City-of-Helsinki/haravajarjestelma/commit/3ee9dda7c1a69275b47b15193ddd0bd3adee4ffa))
+
 ## [1.8.11](https://github.com/City-of-Helsinki/haravajarjestelma/compare/haravajarjestelma-v1.8.10...haravajarjestelma-v1.8.11) (2026-12-15)
 
 
